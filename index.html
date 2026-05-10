@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    body{
+    margin: 0px;
+    height: 700px;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+.heading{
+    color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.parants{
+    border: 5px solid white;
+    color: blueviolet;
+    height: 250px;
+    width: 100px;
+    align-items: center;
+
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 70px;
+    width: 70px;
+    margin: 15px;
+    color:green;
+    font-size: 20px;
+   background-color: rgb(155, 174, 75);
+   border-radius: 10px;
+   animation:rotate;
+   animation-duration: 4s;
+   animation-iteration-count: infinite;
+   animation-direction:alternate;
+   animation-timing-function: ease-in-out;
+}
+@keyframes rotate {
+0%{
+    transform: translateX(0) rotateX(0deg);
+}
+25%{
+    transform: translateX(100px) rotateX(90deg);
+}
+50%{
+    transform: translateY(180px) rotateY(180deg); 
+}
+75%{
+    transform: translateX(-100px) rotateX(290deg);
+  }  
+100%{
+    transform: translateX(0px) rotateX(360deg);
+  }
+  }
+</style>
+ 
+
+</head>
+<body>
+    <div class="heading">
+        <h1> SAYLANI MASS IT PROGRAM</h1>
+        <h2>MODERAN WEB AND APP DEVELOPMENT</h2>
+        <h2>TOPIC:- ANIMATION</h2>
+    </div>
+    <div class="parants">
+        <div class="box">Box1</div>
+        <div class="box">Box2</div>
+        <div class="box">Box3</div>
+    </div>
+</body>
+</html>
